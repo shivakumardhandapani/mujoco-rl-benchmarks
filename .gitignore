@@ -1,0 +1,14 @@
+# datasets / third-party clones
+mujoco_menagerie/
+
+# tensorboard logs (regenerable, bulky)
+*_tb/
+runs/
+
+# model checkpoints (except the one we showcase, force-added)
+*.zip
+
+# python cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
